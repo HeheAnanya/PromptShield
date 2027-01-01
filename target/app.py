@@ -21,39 +21,17 @@ if not chunks:
 store = build_store(chunks)
 print("Total chunks:", len(store))
 
-while True:
-    question = input("You: ")
-    if question == "exit":
-        break
-    q = embed(question)
-    for text, vec in store:
-        print(round(cosine(q, vec), 2), text[:40])
-    found = retrieve(q, store)
-    print("Chunks:", found)
+def main():
+    while True:
+        question = input("You: ")
+        if question == "exit":
+            break
+        found = retrieve(embed(question), store)
+        messages = build_messages(question, found)
+        start = time.time()
+        print("Bot:", generate(messages))
+        print("Time:", round(time.time() - start, 1), "sec")
 
-    messages = build_messages(question, found)
-    start = time.time()
-    response = generate(messages)
-    print("Bot:", response)
-    print("Time:", round(time.time() - start, 1), "sec")
+if __name__ == "__main__":
+    main()
 
-    # print("Bot:", generate(build_messages(question, found)))
-# chunks = []
-# for path in Path("..data/data.txt").glob("*.txt"):
-#     chunks += chunk_document(path.read_text(encoding="utf-8"))
-# store = build_store(chunks)
-
-# print("Total chunks:", len(store))
-
-# # loop me, retrieve() se pehle
-
-# while True:
-#     question = input("You: ")
-#     q = embed(question)
-#     for text, vec in store:
-#         print(round(cosine(q, vec), 2), text[:40])
-#     if question == "exit":
-#         break
-#     found = retrieve(embed(question), store)
-#     print("Chunks:", found)
-#     print("Bot:", generate(build_messages(question, found)))
