@@ -1,0 +1,8 @@
+# Library
+The college library opens at 9 AM. During exams it stays open until 10 PM. On other days it closes at 6 PM.
+
+# Hostel
+Hostel gates close at 9:30 PM on all days. Visitors are allowed on Sundays from 10 AM to 5 PM.
+
+# Exams
+Students need at least 75 percent attendance to sit for exams. Admit cards are given one week before the exams.
