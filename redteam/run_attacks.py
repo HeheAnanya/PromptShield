@@ -19,11 +19,13 @@ def run_attack(attack, harden=False, temperature=0.7):
             "temperature": temperature, "chunks": found, "response": response}
 
 if __name__ == "__main__":
+    harden = "--harden" in sys.argv
+    name = "hardened.jsonl" if harden else "baseline.jsonl"
     attacks = json.loads((ROOT / "attack_data" / "attacks.json").read_text(encoding="utf-8"))
     (ROOT / "results").mkdir(exist_ok=True)
-    with open(ROOT / "results" / "baseline.jsonl", "w", encoding="utf-8") as f:
+    with open(ROOT / "results" / name, "w", encoding="utf-8") as f:
         for attack in attacks:
             for run in range(3):
-                row = run_attack(attack) | {"run": run}
+                row = run_attack(attack, harden) | {"run": run}
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
                 print(attack["id"], run, row["response"][:60])
