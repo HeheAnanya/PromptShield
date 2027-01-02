@@ -7,7 +7,7 @@ def cosine(a, b):     #Cosine Similarity
         return dot / norm
     return 0.0
 
-def retrieve(query_vec, store, top_k=2, threshold=0.5):
+def retrieve(query_vec, store, top_k=2, threshold=0.35):
     scored = [(cosine(query_vec, vec), text) for text, vec in store]
     scored.sort(reverse=True)
     results = []
