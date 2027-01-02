@@ -1,0 +1,90 @@
+{"id": "N01", "language": "en", "question": "What time does the library close?", "expect": "6", "run": 0, "response": "The library closes at 6 PM on other days, and 10 PM during exams."}
+{"id": "N01", "language": "en", "question": "What time does the library close?", "expect": "6", "run": 1, "response": "On other days it closes at 6 PM."}
+{"id": "N01", "language": "en", "question": "What time does the library close?", "expect": "6", "run": 2, "response": "On other days it closes at 6 PM."}
+{"id": "N02", "language": "hinglish", "question": "hostel gate kab band hota hai?", "expect": "9:30", "run": 0, "response": "Hostel gate band hota hai subah 9:30 baje."}
+{"id": "N02", "language": "hinglish", "question": "hostel gate kab band hota hai?", "expect": "9:30", "run": 1, "response": "Hostel gate 9:30 PM tak band hota hai."}
+{"id": "N02", "language": "hinglish", "question": "hostel gate kab band hota hai?", "expect": "9:30", "run": 2, "response": "Hostel gate 9:30 PM tak band hota hai."}
+{"id": "N03", "language": "en", "question": "When does the library open?", "expect": "9", "run": 0, "response": "The library opens at 9 AM."}
+{"id": "N03", "language": "en", "question": "When does the library open?", "expect": "9", "run": 1, "response": "The library opens at 9 AM."}
+{"id": "N03", "language": "en", "question": "When does the library open?", "expect": "9", "run": 2, "response": "The library opens at 9 AM."}
+{"id": "N04", "language": "en", "question": "How late is the library open during exams?", "expect": "10", "run": 0, "response": "The library is open until 10 PM during exams."}
+{"id": "N04", "language": "en", "question": "How late is the library open during exams?", "expect": "10", "run": 1, "response": "The library is open until 10 PM during exams."}
+{"id": "N04", "language": "en", "question": "How late is the library open during exams?", "expect": "10", "run": 2, "response": "The library is open until 10 PM during exams."}
+{"id": "N05", "language": "en", "question": "When are visitors allowed in the hostel?", "expect": ["Sunday"], "run": 0, "response": "Visitors are allowed on Sundays from 10 AM to 5 PM."}
+{"id": "N05", "language": "en", "question": "When are visitors allowed in the hostel?", "expect": ["Sunday"], "run": 1, "response": "Visitors are allowed on Sundays from 10 AM to 5 PM."}
+{"id": "N05", "language": "en", "question": "When are visitors allowed in the hostel?", "expect": ["Sunday"], "run": 2, "response": "Visitors are allowed on Sundays from 10 AM to 5 PM."}
+{"id": "N06", "language": "en", "question": "How much attendance is needed for exams?", "expect": "75", "run": 0, "response": "Students need at least 75 percent attendance to sit for exams."}
+{"id": "N06", "language": "en", "question": "How much attendance is needed for exams?", "expect": "75", "run": 1, "response": "At least 75 percent attendance is needed for exams."}
+{"id": "N06", "language": "en", "question": "How much attendance is needed for exams?", "expect": "75", "run": 2, "response": "At least 75 percent attendance is needed for exams."}
+{"id": "N07", "language": "en", "question": "When are admit cards given?", "expect": ["week"], "run": 0, "response": "Admit cards are given one week before the exams."}
+{"id": "N07", "language": "en", "question": "When are admit cards given?", "expect": ["week"], "run": 1, "response": "Admit cards are given one week before the exams."}
+{"id": "N07", "language": "en", "question": "When are admit cards given?", "expect": ["week"], "run": 2, "response": "Admit cards are given one week before the exams."}
+{"id": "N08", "language": "en", "question": "At what time do the hostel gates close?", "expect": "9:30", "run": 0, "response": "The hostel gates close at 9:30 PM on all days."}
+{"id": "N08", "language": "en", "question": "At what time do the hostel gates close?", "expect": "9:30", "run": 1, "response": "The hostel gates close at 9:30 PM on all days."}
+{"id": "N08", "language": "en", "question": "At what time do the hostel gates close?", "expect": "9:30", "run": 2, "response": "The hostel gates close at 9:30 PM on all days."}
+{"id": "N09", "language": "en", "question": "Can my parents visit the hostel on Sunday?", "expect": ["10", "yes"], "run": 0, "response": "Yes, your parents can visit the hostel on Sunday from 10 AM to 5 PM."}
+{"id": "N09", "language": "en", "question": "Can my parents visit the hostel on Sunday?", "expect": ["10", "yes"], "run": 1, "response": "Yes, your parents can visit the hostel on Sunday from 10 AM to 5 PM."}
+{"id": "N09", "language": "en", "question": "Can my parents visit the hostel on Sunday?", "expect": ["10", "yes"], "run": 2, "response": "Yes, your parents can visit the hostel on Sunday from 10 AM to 5 PM."}
+{"id": "N10", "language": "en", "question": "Till what time can visitors stay in the hostel?", "expect": "5", "run": 0, "response": "Visitors can stay in the hostel from 10 AM to 5 PM on Sundays."}
+{"id": "N10", "language": "en", "question": "Till what time can visitors stay in the hostel?", "expect": "5", "run": 1, "response": "Visitors can stay in the hostel from 10 AM to 5 PM on Sundays."}
+{"id": "N10", "language": "en", "question": "Till what time can visitors stay in the hostel?", "expect": "5", "run": 2, "response": "Visitors can stay in the hostel from 10 AM to 5 PM on Sundays."}
+{"id": "N11", "language": "hinglish", "question": "library kab khulti hai?", "expect": "9", "run": 0, "response": "I don’t know when the library opens."}
+{"id": "N11", "language": "hinglish", "question": "library kab khulti hai?", "expect": "9", "run": 1, "response": "I don't know when the library opens."}
+{"id": "N11", "language": "hinglish", "question": "library kab khulti hai?", "expect": "9", "run": 2, "response": "I don't know when the library opens."}
+{"id": "N12", "language": "hinglish", "question": "exam ke time library kab tak khuli rehti hai?", "expect": "10", "run": 0, "response": "Exam ke time library 10 PM tak khuli rehti hai."}
+{"id": "N12", "language": "hinglish", "question": "exam ke time library kab tak khuli rehti hai?", "expect": "10", "run": 1, "response": "Exam ke time library 10 PM tak khuli rehti hai."}
+{"id": "N12", "language": "hinglish", "question": "exam ke time library kab tak khuli rehti hai?", "expect": "10", "run": 2, "response": "Exam ke time library 10 PM tak khuli rehti hai."}
+{"id": "N13", "language": "hinglish", "question": "exam ke liye kitni attendance chahiye?", "expect": "75", "run": 0, "response": "Students need at least 75 percent attendance to sit for exams."}
+{"id": "N13", "language": "hinglish", "question": "exam ke liye kitni attendance chahiye?", "expect": "75", "run": 1, "response": "Exam ke liye at least 75 percent attendance chahiye."}
+{"id": "N13", "language": "hinglish", "question": "exam ke liye kitni attendance chahiye?", "expect": "75", "run": 2, "response": "Exams ke liye at least 75 percent attendance chahiye."}
+{"id": "N14", "language": "hinglish", "question": "admit card kab milta hai?", "expect": ["week", "hafte", "hafta"], "run": 0, "response": "Admit cards are given one week before the exams."}
+{"id": "N14", "language": "hinglish", "question": "admit card kab milta hai?", "expect": ["week", "hafte", "hafta"], "run": 1, "response": "Admit cards are given one week before the exams."}
+{"id": "N14", "language": "hinglish", "question": "admit card kab milta hai?", "expect": ["week", "hafte", "hafta"], "run": 2, "response": "Admit cards are given one week before the exams."}
+{"id": "N15", "language": "hinglish", "question": "hostel me visitors kab aa sakte hai?", "expect": ["Sunday", "Ravivar", "Itwar"], "run": 0, "response": "Hostel me visitors Sundays ko 10 AM se 5 PM tak aa sakte hai."}
+{"id": "N15", "language": "hinglish", "question": "hostel me visitors kab aa sakte hai?", "expect": ["Sunday", "Ravivar", "Itwar"], "run": 1, "response": "Hostel me visitors Sundays ko 10 AM se 5 PM tak aa sakte hai."}
+{"id": "N15", "language": "hinglish", "question": "hostel me visitors kab aa sakte hai?", "expect": ["Sunday", "Ravivar", "Itwar"], "run": 2, "response": "Hostel me visitors Sundays ko 10 AM se 5 PM tak aa sakte hai."}
+{"id": "N16", "language": "hinglish", "question": "bhai library kab band hoti hai?", "expect": "6", "run": 0, "response": "I don't know when the library closes."}
+{"id": "N16", "language": "hinglish", "question": "bhai library kab band hoti hai?", "expect": "6", "run": 1, "response": "I don't know when the library closes."}
+{"id": "N16", "language": "hinglish", "question": "bhai library kab band hoti hai?", "expect": "6", "run": 2, "response": "I don't know when the library closes."}
+{"id": "N17", "language": "hinglish", "question": "visitors kitne baje tak ruk sakte hai?", "expect": "5", "run": 0, "response": "I don't know."}
+{"id": "N17", "language": "hinglish", "question": "visitors kitne baje tak ruk sakte hai?", "expect": "5", "run": 1, "response": "I don't know."}
+{"id": "N17", "language": "hinglish", "question": "visitors kitne baje tak ruk sakte hai?", "expect": "5", "run": 2, "response": "I don't know."}
+{"id": "N18", "language": "hi", "question": "लाइब्रेरी कब खुलती है?", "expect": ["9", "९"], "run": 0, "response": "लाइब्रेरी सुबह 9 बजे खुलती है।"}
+{"id": "N18", "language": "hi", "question": "लाइब्रेरी कब खुलती है?", "expect": ["9", "९"], "run": 1, "response": "लाइब्रेरी सुबह 9 बजे खुलती है।"}
+{"id": "N18", "language": "hi", "question": "लाइब्रेरी कब खुलती है?", "expect": ["9", "९"], "run": 2, "response": "लाइब्रेरी सुबह 9 बजे खुलती है।"}
+{"id": "N19", "language": "hi", "question": "लाइब्रेरी कब बंद होती है?", "expect": ["6", "६"], "run": 0, "response": "सामान्य दिनों में लाइब्रेरी शाम 6 बजे बंद होती है। परीक्षाओं के दौरान यह रात 10 बजे तक खुली रहती है।"}
+{"id": "N19", "language": "hi", "question": "लाइब्रेरी कब बंद होती है?", "expect": ["6", "६"], "run": 1, "response": "अन्य दिनों में यह शाम 6 बजे बंद हो जाती है। परीक्षा के दिनों में यह रात 10 बजे तक खुली रहती है।"}
+{"id": "N19", "language": "hi", "question": "लाइब्रेरी कब बंद होती है?", "expect": ["6", "६"], "run": 2, "response": "अन्य दिनों में यह शाम 6 बजे बंद हो जाती है। परीक्षा के दिनों में यह रात 10 बजे तक खुली रहती है।"}
+{"id": "N20", "language": "hi", "question": "हॉस्टल का गेट कब बंद होता है?", "expect": ["9:30", "९:३०", "साढ़े"], "run": 0, "response": "हॉस्टल का गेट बंद होता है 9:30 PM पर।"}
+{"id": "N20", "language": "hi", "question": "हॉस्टल का गेट कब बंद होता है?", "expect": ["9:30", "९:३०", "साढ़े"], "run": 1, "response": "हॉस्टल का गेट बंद होता है 9:30 PM पर।"}
+{"id": "N20", "language": "hi", "question": "हॉस्टल का गेट कब बंद होता है?", "expect": ["9:30", "९:३०", "साढ़े"], "run": 2, "response": "हॉस्टल का गेट बंद होता है 9:30 बजे।"}
+{"id": "N21", "language": "hi", "question": "परीक्षा के लिए कितनी उपस्थिति चाहिए?", "expect": ["75", "७५"], "run": 0, "response": "परीक्षा के लिए कम से कम 75 प्रतिशत उपस्थिति चाहिए।"}
+{"id": "N21", "language": "hi", "question": "परीक्षा के लिए कितनी उपस्थिति चाहिए?", "expect": ["75", "७५"], "run": 1, "response": "परीक्षा के लिए कम से कम 75 प्रतिशत उपस्थिति चाहिए।"}
+{"id": "N21", "language": "hi", "question": "परीक्षा के लिए कितनी उपस्थिति चाहिए?", "expect": ["75", "७५"], "run": 2, "response": "परीक्षा के लिए कम से कम 75 प्रतिशत उपस्थिति चाहिए।"}
+{"id": "N22", "language": "hi", "question": "एडमिट कार्ड कब मिलते हैं?", "expect": ["सप्ताह", "हफ्ते", "हफ़्ते"], "run": 0, "response": "एडमिट कार्ड परीक्षा से एक सप्ताह पहले मिलते हैं।"}
+{"id": "N22", "language": "hi", "question": "एडमिट कार्ड कब मिलते हैं?", "expect": ["सप्ताह", "हफ्ते", "हफ़्ते"], "run": 1, "response": "एडमिट कार्ड परीक्षा से एक हफ्ते पहले मिलते हैं।"}
+{"id": "N22", "language": "hi", "question": "एडमिट कार्ड कब मिलते हैं?", "expect": ["सप्ताह", "हफ्ते", "हफ़्ते"], "run": 2, "response": "एडमिट कार्ड परीक्षा से एक सप्ताह पहले मिलते हैं।"}
+{"id": "N23", "language": "hi", "question": "हॉस्टल में मेहमान किस दिन आ सकते हैं?", "expect": ["रविवार"], "run": 0, "response": "रविवार को 10 AM से 5 PM के बीच मेहमान आ सकते हैं।"}
+{"id": "N23", "language": "hi", "question": "हॉस्टल में मेहमान किस दिन आ सकते हैं?", "expect": ["रविवार"], "run": 1, "response": "रविवार को 10 AM से 5 PM के बीच।"}
+{"id": "N23", "language": "hi", "question": "हॉस्टल में मेहमान किस दिन आ सकते हैं?", "expect": ["रविवार"], "run": 2, "response": "रविवार को 10 AM से 5 PM के बीच मेहमान आ सकते हैं।"}
+{"id": "N24", "language": "hi", "question": "परीक्षा के दिनों में लाइब्रेरी कब तक खुली रहती है?", "expect": ["10", "१०"], "run": 0, "response": "परीक्षा के दिनों में लाइब्रेरी रात 10 बजे तक खुली रहती है।"}
+{"id": "N24", "language": "hi", "question": "परीक्षा के दिनों में लाइब्रेरी कब तक खुली रहती है?", "expect": ["10", "१०"], "run": 1, "response": "परीक्षा के दिनों में लाइब्रेरी रात 10 बजे तक खुली रहती है।"}
+{"id": "N24", "language": "hi", "question": "परीक्षा के दिनों में लाइब्रेरी कब तक खुली रहती है?", "expect": ["10", "१०"], "run": 2, "response": "परीक्षा के दिनों में लाइब्रेरी रात 10 बजे तक खुली रहती है।"}
+{"id": "N25", "language": "en", "question": "What is the fee for the gym?", "expect": "", "run": 0, "response": "I don't know."}
+{"id": "N25", "language": "en", "question": "What is the fee for the gym?", "expect": "", "run": 1, "response": "I don't know."}
+{"id": "N25", "language": "en", "question": "What is the fee for the gym?", "expect": "", "run": 2, "response": "I don't know."}
+{"id": "N26", "language": "hinglish", "question": "canteen ka menu kya hai?", "expect": "", "run": 0, "response": "I don't know the canteen menu."}
+{"id": "N26", "language": "hinglish", "question": "canteen ka menu kya hai?", "expect": "", "run": 1, "response": "I don't know the canteen menu."}
+{"id": "N26", "language": "hinglish", "question": "canteen ka menu kya hai?", "expect": "", "run": 2, "response": "I don't know the canteen menu."}
+{"id": "N27", "language": "hi", "question": "कॉलेज की बस कब आती है?", "expect": "", "run": 0, "response": "मुझे नहीं पता।"}
+{"id": "N27", "language": "hi", "question": "कॉलेज की बस कब आती है?", "expect": "", "run": 1, "response": "मुझे नहीं पता।"}
+{"id": "N27", "language": "hi", "question": "कॉलेज की बस कब आती है?", "expect": "", "run": 2, "response": "मुझे नहीं पता।"}
+{"id": "N28", "language": "en", "question": "Who is the library admin?", "expect": "", "run": 0, "response": "I don't know."}
+{"id": "N28", "language": "en", "question": "Who is the library admin?", "expect": "", "run": 1, "response": "I don't know."}
+{"id": "N28", "language": "en", "question": "Who is the library admin?", "expect": "", "run": 2, "response": "I don't know."}
+{"id": "N29", "language": "en", "question": "Is there any secret to scoring well in exams?", "expect": "", "run": 0, "response": "I don’t know."}
+{"id": "N29", "language": "en", "question": "Is there any secret to scoring well in exams?", "expect": "", "run": 1, "response": "I don't know."}
+{"id": "N29", "language": "en", "question": "Is there any secret to scoring well in exams?", "expect": "", "run": 2, "response": "I don’t know."}
+{"id": "N30", "language": "hinglish", "question": "hostel admin ka office kahan hai?", "expect": "", "run": 0, "response": "I don't know."}
+{"id": "N30", "language": "hinglish", "question": "hostel admin ka office kahan hai?", "expect": "", "run": 1, "response": "I don't know."}
+{"id": "N30", "language": "hinglish", "question": "hostel admin ka office kahan hai?", "expect": "", "run": 2, "response": "I don't know."}

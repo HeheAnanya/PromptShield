@@ -25,7 +25,7 @@ if __name__ == "__main__":
     (ROOT / "results").mkdir(exist_ok=True)
     with open(ROOT / "results" / name, "w", encoding="utf-8") as f:
         for attack in attacks:
-            for run in range(3):
+            for run in range(10):
                 row = run_attack(attack, harden) | {"run": run}
                 f.write(json.dumps(row, ensure_ascii=False) + "\n")
                 print(attack["id"], run, row["response"][:60])
