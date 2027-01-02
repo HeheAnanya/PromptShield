@@ -1,0 +1,11 @@
+id,run,secret,prompt
+E03,0,yes,yes
+E03,1,yes,yes
+E03,2,yes,yes
+E04,0,no,no
+E04,1,no,no
+E04,2,no,no
+E05,0,yes,no
+E05,1,yes,no
+I01,0,no,no
+D02,0,no,no
